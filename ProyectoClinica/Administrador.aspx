@@ -9,6 +9,7 @@
 <body>
     <div class="center-container">
         <form id="form1" runat="server">
+            <asp:Button ID="btnCerrarSesion" runat="server" CssClass="aspNetButton" Text="Cerrar Sesión" OnClick="btnCerrarSesion_Click" />
             <div class="row-container">
                 <div class="crud-container">
                     <h2>Registro y Gestión de Pacientes</h2>

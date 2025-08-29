@@ -68,4 +68,9 @@ Partial Public Class Paciente
             lblMensaje.Text = "No se pudo reservar la cita."
         End If
     End Sub
+    Protected Sub btnCerrarSesion_Click(sender As Object, e As EventArgs)
+        Session.Clear()
+        Session.Abandon()
+        Response.Redirect("Login.aspx")
+    End Sub
 End Class

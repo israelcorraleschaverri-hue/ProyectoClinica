@@ -423,5 +423,9 @@ Public Class Administrador
             End If
         End If
     End Sub
-
+    Protected Sub btnCerrarSesion_Click(sender As Object, e As EventArgs)
+        Session.Clear()
+        Session.Abandon()
+        Response.Redirect("Login.aspx")
+    End Sub
 End Class
